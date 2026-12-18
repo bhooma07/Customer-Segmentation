@@ -56,6 +56,6 @@ The approximate silhouette scores recorded during the project were:
 - Why cluster interpretation matters alongside numerical evaluation.
 
 
-
+## Created by
 **Bhoomika**  
 Data Science & AI enthusiast with a postgraduate background in Zoology.
