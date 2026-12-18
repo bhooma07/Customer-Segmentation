@@ -55,7 +55,7 @@ The approximate silhouette scores recorded during the project were:
 - How to compare clustering results using silhouette scores.
 - Why cluster interpretation matters alongside numerical evaluation.
 
-## Author
+
 
 **Bhoomika**  
 Data Science & AI enthusiast with a postgraduate background in Zoology.
